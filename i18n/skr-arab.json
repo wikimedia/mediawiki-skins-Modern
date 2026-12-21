@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"skinname-modern": "جدید",
+	"modern.css": "/* اتھاں آلی ساری CSS Modern سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"modern.js": "/* اتھاں آلی ساری جاوا اسکرپٹ Modern سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"modern-desc": "سائیڈبار اَتے اتلی پٹی آلی نیلی/سرمئی سکن۔ MonoBook توں بݨائی ڳئی"
+}
